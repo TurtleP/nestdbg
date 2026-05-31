@@ -1,0 +1,26 @@
+[[candidate]]
+device = "Nintendo 3DS"
+binary = "arm-none-eabi-addr2line"
+magic = "3dsx_crt0.o"
+args = ["arm"]
+search_path = "devkitARM/bin"
+runtime_base = 0x00000000
+elf_text_base = 0x00000000
+
+[[candidate]]
+device = "Nintendo Switch"
+binary = "aarch64-none-elf-addr2line"
+magic = "switch_crt0.o"
+args = []
+search_path = "devkitA64/bin"
+runtime_base = 0x00000000
+elf_text_base = 0x00000000
+
+[[candidate]]
+device = "Nintendo Wii U"
+binary = "powerpc-eabi-addr2line"
+magic = "crt0_rpx.o"
+args = []
+search_path = "devkitPPC/bin"
+runtime_base = 0x0C000000
+elf_text_base = 0x02000000

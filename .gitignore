@@ -1,5 +1,1 @@
-debug/
-target/
-**/*.rs.bk
-*.pdb
-*.elf
+/target
